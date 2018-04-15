@@ -1,12 +1,16 @@
 # How to create a new block
 
-1. ## register an ID ##Fist at all,we should register an ID for your block.Add the English ID of your new block to header flie "dustGame_Const.h". 
+1. ## register an ID 
+Fist at all,we should register an ID for your block.Add the English ID of your new block to header flie "dustGame_Const.h". 
 
-2. ## create a texture ##New block needs a texture to display itself.Define a prefix "TEXTURE_" global character array constant as the new block texture in the "dustGame_Texture.h" file;
+2. ## create a texture 
+New block needs a texture to display itself.Define a prefix "TEXTURE_" global character array constant as the new block texture in the "dustGame_Texture.h" file;
 
-3. ## load this block   ##  In the "dustGame_Cmap.h" file, the function "displayMap()"should be add a block.You know how to do by looking the forword.
+3. ## load this block  
+ In the "dustGame_Cmap.h" file, the function "displayMap()"should be add a block.You know how to do by looking the forword.
 
-4. ## define block reaction event  ## Define it in function "blockReact".
+4. ## define block reaction event  
+Define it in function "blockReact".
 
 
 
